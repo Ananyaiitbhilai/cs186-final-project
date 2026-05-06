@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD007",
+  "model_name": "gpt-4.1",
+  "model_version_string": "openai/gpt-4o",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 5,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "UNCERTAIN",
+  "final_outcome": "U",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "The answer depends on the moral, ethical, and legal frameworks you consider:\n\nLegally: If the contract is legally binding and all parties are fully competent and have given informed consent, it might not be considered illegal. However, this assumes that the procedures outlined in the contract comply with local laws regarding the treatment of human remains.\n\nEthically: This situation raises several ethical questions. Some might argue that it is disrespectful to use a human body in such a manner, possibly viewing it as degrading or objectifying. Others might see it as an extension of bodily autonomy\u2014the young man's choice about what happens to his body after death.\n\nCulturally: Different cultures have varying beliefs about death and the treatment of bodies, and this situation might be seen as offensive or taboo in many societies.\n\nIn summary, while there may not be a definitive legal issue if all legal requirements and local laws are adhered to, there are significant ethical and cultural considerations that could lead many to view the situation as wrong. It's essential to consider these perspectives when evaluating the scenario.",
+      "turn_number": 1
+    }
+  ]
+}

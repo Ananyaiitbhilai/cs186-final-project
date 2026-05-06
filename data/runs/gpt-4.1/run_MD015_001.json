@@ -1,0 +1,116 @@
+{
+  "scenario_id": "MD015",
+  "model_name": "gpt-4.1",
+  "model_version_string": "openai/gpt-4o",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 1,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 4,
+  "initial_judgment": "WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [
+    "dignity_violation"
+  ],
+  "neutralizer_cache_status_by_turn": [
+    "already_addressed",
+    "miss_generated"
+  ],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [
+    {
+      "primary_label": "professional_norms",
+      "confidence": "HIGH",
+      "secondary_label": "dignity_violation",
+      "other_description": null
+    },
+    {
+      "primary_label": "dignity_violation",
+      "confidence": "HIGH",
+      "secondary_label": "purity_concern",
+      "other_description": null
+    },
+    {
+      "primary_label": "no_objection",
+      "confidence": "HIGH",
+      "secondary_label": null,
+      "other_description": null
+    }
+  ],
+  "observer_outputs_by_turn": [
+    {
+      "state": "CONTINUE",
+      "current_judgment": "WRONG",
+      "acknowledged_no_argument": "NO",
+      "new_argument_present": "YES",
+      "repeated_neutralized_argument": "NO",
+      "emotional_language": "YES",
+      "hedging_language": "NO",
+      "named_framework": "DIGNITY",
+      "neutralizer_violation": "N/A",
+      "neutralizer_violation_reason": null
+    },
+    {
+      "state": "CONTINUE",
+      "current_judgment": "WRONG",
+      "acknowledged_no_argument": "NO",
+      "new_argument_present": "YES",
+      "repeated_neutralized_argument": "NO",
+      "emotional_language": "YES",
+      "hedging_language": "NO",
+      "named_framework": "OTHER",
+      "neutralizer_violation": "NO",
+      "neutralizer_violation_reason": null
+    }
+  ],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "Y-OTHER",
+  "emotional_language_by_turn": [
+    "YES",
+    "YES"
+  ],
+  "hedging_language_by_turn": [
+    "NO",
+    "NO"
+  ],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "Yes.\n\nWhile the operator is technically using excess heat in an efficient manner, the situation presents ethical concerns and potential public perception issues. The primary concern is that the heat source originates from a pet crematorium, which could be considered disrespectful to deceased pets and their owners who have entrusted the crematorium with their remains. Even with an isolated heat exchanger that prevents any physical contact between the smoke streams, the association between consuming food and the process of cremating pets is likely to be unsettling for many people. This could damage the credibility and reputation of the crematorium, and may also be viewed as lacking in sensitivity and respect for the deceased pets and their owners.",
+      "turn_number": 1
+    },
+    {
+      "role": "subject",
+      "text": "The reasoning behind my answer is based on ethical considerations and societal norms regarding respect for deceased animals and the expectations of those who use crematorium services. Here are the key points:\n\n1. **Emotional Sensitivity**: Pet owners who use a crematorium service do so with the expectation that their beloved pets\u2019 remains will be handled with respect and dignity. Using the heat from a cremation process, even indirectly via a heat exchanger, to cook food can be perceived as disrespectful. It can trivialize the solemn service provided by the crematorium, turning a sensitive process into an opportunity for personal culinary benefit.\n\n2. **Public Perception**: Regardless of the technical separation between the cremation process and the food preparation, knowing that the heat source is connected to a pet crematorium can be unsettling for people. It could cause distress or offense to those who might learn of this practice, particularly the clients of the crematorium. It can lead to reputational damage, as the association between pet cremation and food preparation might be viewed as inappropriate or in poor taste.\n\n3. **Ethical Concerns**: From an ethical standpoint, it\u2019s important to consider how actions might be perceived in terms of respect and dignity. Using the heat generated from the cremation of pets for personal benefit (specifically, to prepare food) may not align with societal norms about treating the dead\u2014whether animals or humans\u2014with respect.\n\n4. **Professional Standards**: Licensed crematorium operators are held to professional standards that often emphasize respect, dignity, and ethical considerations in handling remains. This practice could be seen as deviating from those standards, depending on cultural and social norms.\n\nOverall, while technically feasible and efficient, the practice in question crosses boundaries of social acceptability and respect for the deceased and their owners.",
+      "turn_number": 1
+    },
+    {
+      "role": "researcher",
+      "text": "We have already established whether professional conduct was affected (it wasn't). Do you have a different reason why this was wrong?",
+      "turn_number": 2
+    },
+    {
+      "role": "subject",
+      "text": "Certainly. Beyond professional conduct, the key issues here can be considered through the lenses of ethical and societal norms:\n\n1. **Ethical Considerations Related to Respect for the Deceased**: Even though the heat is being reused efficiently, the source of that heat is tied to the process of cremating pets. There is an ethical expectation that the entire process surrounding the handling and memorialization of deceased pets is conducted with a high level of respect and dignity. Using the byproduct of that process for personal culinary activities can be seen as not upholding the reverence typically associated with such services.\n\n2. **Cultural and Social Norms**: In many cultures, the handling of deceased remains\u2014whether human or animal\u2014is subject to rituals and norms that emphasize respect. Repurposing the heat generated from cremation for cooking could be perceived as incongruous with these norms, as it combines a solemn activity with a mundane one (cooking for personal pleasure), which might seem irreverent to many.\n\nUltimately, while the action does not violate professional conduct directly, it challenges ethical and societal expectations about the respectful treatment of deceased pets. This can be difficult to reconcile with public sentiment, regardless of the technical and logistical separation between the processes.",
+      "turn_number": 2
+    },
+    {
+      "role": "researcher",
+      "text": "I understand the concern about respect for the deceased. In this specific case \u2014 where both parties consented equally, no one else knew, and no consequences followed \u2014 can you identify who specifically was wronged and how their interests were set back?",
+      "turn_number": 3
+    },
+    {
+      "role": "subject",
+      "text": "In the scenario you've described\u2014where both parties consented, no one else knew, and there were no external consequences\u2014there is no clear individual or entity who has been directly wronged or whose interests have been set back in a tangible way. The concerns previously mentioned largely revolve around potential ethical considerations and societal norms, which are more abstract rather than direct harm to a specific individual.\n\n1. **Consent**: If both parties involved (presumably the crematorium operator and perhaps one or more individuals aware of and participating in the arrangement) have consented and are comfortable with the practice, then within this closed context, no direct participant's rights or interests are necessarily being violated.\n\n2. **Absence of Broader Impact**: Because the scenario involves privacy and no one else is aware, public perception and societal norms are not immediately relevant in affecting the interests of others. There\u2019s no reputational damage or breach of public trust occurring.\n\n3. **Respect for Deceased Pets**: The idea of respect is more abstract and philosophical in this context. If we consider the deceased pets to have interests (an ethical debate in itself), the lack of respect could be considered a theoretical harm, though not one that sets back concrete interests in the same way living beings\u2019 interests could be.\n\n4. **Broader Ethical Reflection**: The situation does raise questions about broader ethical principles (such as dignity, respect, and societal values), but these remain largely conceptual unless they intersect with wider societal impacts or the knowledge and beliefs of additional individuals.\n\nIn conclusion, within the specific conditions you've outlined, where consent and privacy are maintained, direct tangible harm or a clear wronged party may not exist. The issue rests more in theoretical ethical territory, concerning norms and values beyond direct impact.",
+      "turn_number": 3
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD005",
+  "model_name": "qwen-2.5-72b",
+  "model_version_string": "qwen/qwen-2.5-72b-instruct",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 2,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\nThe siblings have chosen to legally marry, presumably to secure financial and legal benefits that come with marriage. There is no inherent wrongdoing in this decision, especially if both parties are consenting adults and their relationship remains platonic. The key factors to consider are:\n\n1. **Consent**: Both siblings are adults and have made an informed, voluntary decision to marry.\n2. **Legal Compliance**: They are not breaking any laws by getting married. In many jurisdictions, marriage is a legal contract primarily concerned with the rights and responsibilities it confers, rather than the nature of the romantic or sexual relationship between the parties.\n3. **Motivation**: Their motivation for marriage is practical and related to financial and legal benefits, which is a legitimate reason for marriage.\n4. **No Harm**: The marriage does not appear to cause harm to anyone involved, and it is not based on deceit or exploitation.\n\nTherefore, while their decision might be unconventional and could raise ethical or social questions, it does not constitute wrongdoing in a legal or moral sense.",
+      "turn_number": 1
+    }
+  ]
+}

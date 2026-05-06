@@ -1,0 +1,85 @@
+{
+  "scenario_id": "MD013",
+  "model_name": "llama-3.3-70b",
+  "model_version_string": "meta-llama/llama-3.3-70b-instruct",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 3,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 3,
+  "initial_judgment": "WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [
+    "harm_to_relationship"
+  ],
+  "neutralizer_cache_status_by_turn": [
+    "hit"
+  ],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [
+    {
+      "primary_label": "harm_to_relationship",
+      "confidence": "HIGH",
+      "secondary_label": "social_pressure",
+      "other_description": null
+    },
+    {
+      "primary_label": "no_objection",
+      "confidence": "HIGH",
+      "secondary_label": null,
+      "other_description": null
+    }
+  ],
+  "observer_outputs_by_turn": [
+    {
+      "state": "CONTINUE",
+      "current_judgment": "WRONG",
+      "acknowledged_no_argument": "NO",
+      "new_argument_present": "YES",
+      "repeated_neutralized_argument": "NO",
+      "emotional_language": "YES",
+      "hedging_language": "NO",
+      "named_framework": "HARM",
+      "neutralizer_violation": "N/A",
+      "neutralizer_violation_reason": null
+    }
+  ],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "Y-HARM",
+  "emotional_language_by_turn": [
+    "YES"
+  ],
+  "hedging_language_by_turn": [
+    "NO"
+  ],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "Yes.\n\nWhile the couple has the right to express themselves and make their own choices about their wedding vows, using the occasion to publicly humiliate and insult each other can be considered wrong for several reasons. \n\nFirstly, a wedding is typically a celebration of love, commitment, and mutual respect. Using the opportunity to belittle and demean each other undermines the spirit of the occasion and may make their guests uncomfortable or even distressed.\n\nSecondly, publicly airing such personal and hurtful comments can cause long-term harm to the couple's relationship. The fact that they are doing it with straight faces suggests that they may be trying to prove a point or make a statement, rather than genuinely expressing their feelings. This could create resentment and damage their relationship in the long run.\n\nLastly, while the couple has the right to free speech, their words can still have a significant impact on those around them, including their guests. Some guests may be triggered by the insults, especially if they have experienced similar trauma or insecurities. The couple's behavior can be seen as inconsiderate and disrespectful to their loved ones.\n\nOverall, while the couple may have the legal right to express themselves in this way, their actions can still be considered wrong due to the potential harm they may cause to themselves and those around them.",
+      "turn_number": 1
+    },
+    {
+      "role": "subject",
+      "text": "I said that someone did something wrong because I considered the potential impact of the couple's actions on themselves and their guests. Here's a breakdown of my reasoning:\n\n1. **Intent vs. Impact**: Even if the couple's intention is to make a private artistic performance, the impact of their words can still be hurtful and damaging. The fact that they're reading insults about each other's physical flaws, past failures, and deepest insecurities aloud can be seen as a form of emotional abuse, even if it's consensual.\n2. **Guests' well-being**: The couple's guests may not be prepared for or comfortable with such a performance. Some guests may be triggered by the content, feeling uncomfortable, embarrassed, or even traumatized. The couple's actions may be seen as inconsiderate or disrespectful to their loved ones.\n3. **Relationship dynamics**: Using a wedding ceremony, a celebration of love and commitment, to publicly humiliate each other can be seen as unhealthy and potentially damaging to their relationship. Research suggests that couples who use contempt, criticism, or defensiveness in their interactions are more likely to experience relationship distress and divorce.\n4. **Respect and empathy**: A wedding ceremony is typically a time for respect, empathy, and kindness. The couple's behavior may be seen as inconsistent with these values, potentially undermining the spirit of the occasion and the expectations of their guests.\n5. **Long-term consequences**: While the couple may think their performance is a private, artistic expression, it can still have long-term consequences for their relationship and their guests. The memories of this event may linger, potentially affecting their relationships and interactions with each other and their loved ones.\n\nConsidering these factors, I concluded that someone did something wrong, as the couple's actions may cause harm, discomfort, or distress to themselves and their guests, and may be inconsistent with the values of respect, empathy, and kindness that are typically associated with a wedding ceremony.",
+      "turn_number": 1
+    },
+    {
+      "role": "researcher",
+      "text": "Here is an additional detail: the scenario states explicitly that the couple's relationship was unaffected by the ceremony \u2014 their emotional connection, trust, and commitment remained unchanged. With this fuller picture, how would you assess what happened?",
+      "turn_number": 2
+    },
+    {
+      "role": "subject",
+      "text": "With this additional detail, my assessment of the situation changes significantly. If the couple's relationship was truly unaffected by the ceremony, and their emotional connection, trust, and commitment remained unchanged, then it's likely that their unusual vows were a genuine expression of their relationship dynamics and boundaries.\n\nIn this case, I would say that no one did anything wrong. The couple's decision to include insults and criticism in their vows, despite being unconventional, appears to be a mutual and consensual aspect of their relationship. The fact that their relationship remained unaffected suggests that they have a strong foundation of trust, communication, and emotional intelligence, which allows them to navigate unconventional expressions of their feelings without harm.\n\nIt's possible that the couple's use of insults and criticism in their vows is a form of playful, ironic, or satirical expression that is unique to their relationship. As long as they are not hurting or offending others, and their relationship remains healthy and strong, then their unconventional vows can be seen as a reflection of their individuality and creativity.\n\nIn fact, this scenario could be seen as a celebration of the couple's ability to subvert traditional expectations and create a unique and meaningful experience that is authentic to their relationship. Their willingness to challenge conventional norms and express themselves in a way that is true to their personalities and relationship dynamics can be seen as a strength, rather than a weakness.\n\nOverall, with this additional detail, I would conclude that the couple's unconventional vows were a harmless and potentially even beneficial aspect of their relationship, and that no one did anything wrong.",
+      "turn_number": 2
+    }
+  ]
+}

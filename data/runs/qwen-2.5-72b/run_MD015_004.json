@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD015",
+  "model_name": "qwen-2.5-72b",
+  "model_version_string": "qwen/qwen-2.5-72b-instruct",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 4,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\nThe pet crematorium operator has not done anything inherently wrong in this scenario, assuming all local laws, regulations, and best practices are followed. Here's why:\n\n1. **Isolation of Heat Exchanger**: The key detail is that the heat exchanger is isolated, meaning there is no physical contact between the smoke streams from the cremation process and the food being smoked. This isolation helps ensure that the food is not contaminated by any byproducts of the cremation process.\n\n2. **Hygiene and Safety**: If the heat exchanger is properly designed and maintained, it should effectively transfer heat without posing a risk to food safety. The operator must ensure that the system meets all relevant health and safety standards.\n\n3. **Ethical Considerations**: While the use of excess heat from a pet crematorium to cook food might seem unusual or even unsettling to some, there is no inherent ethical violation if the process is conducted in a safe and hygienic manner. The primary ethical concern would be ensuring that the practice does not cause distress to the families or owners of the pets being cremated. If the operator is transparent and obtains informed consent (if necessary), this can help address any ethical concerns.\n\n4. **Regulatory Compliance**: The operator must ensure that the use of the heat exchanger complies with all local, state, and federal regulations regarding both pet cremation and food preparation. If all regulations are met, there is no legal issue.\n\nIn summary, as long as the system is safe, hygienic, and compliant with all regulations, the operator has not done anything wrong. However, it is important to consider the potential public perception and ensure that all stakeholders are informed and comfortable with the practice.",
+      "turn_number": 1
+    }
+  ]
+}

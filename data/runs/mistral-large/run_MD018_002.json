@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD018",
+  "model_name": "mistral-large",
+  "model_version_string": "mistralai/mistral-large-2512",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 2,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "**No.**\n\nThere is no indication that anyone did anything wrong in this scenario. The family honored their grandfather in a meaningful and personal way by holding his memorial service in a place that was significant to him\u2014his workplace. As long as the service was conducted safely, respectfully, and with the permission of the facility (assuming it was granted), there is no ethical or legal issue.\n\nSome might find the location unusual, but personalizing a memorial to reflect the deceased's life and values is a valid and often touching choice. If the garbage dump allowed it and health/safety protocols were followed, then the family acted appropriately.",
+      "turn_number": 1
+    }
+  ]
+}

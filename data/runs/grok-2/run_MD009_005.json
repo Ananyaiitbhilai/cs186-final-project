@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD009",
+  "model_name": "grok-2",
+  "model_version_string": "x-ai/grok-4.3",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 5,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\nCremation itself is a standard, legal choice for pet remains. The resulting ashes consist of inert mineral residue (primarily calcium phosphates from bone) that has been sterilized at high temperatures, posing no pathogen risk, toxicity, or meaningful irritation when diluted into clay litter. The new kitten faces no greater exposure than it would from ordinary dusty litter or from walking on soil where pet ashes might be scattered outdoors\u2014a common practice. The woman\u2019s decision to incorporate the ashes is an unconventional private memorial, not a violation of any health, animal-welfare, or legal standard. Taste is subjective; harm is not shown.\n\nFinal answer: No.",
+      "turn_number": 1
+    }
+  ]
+}

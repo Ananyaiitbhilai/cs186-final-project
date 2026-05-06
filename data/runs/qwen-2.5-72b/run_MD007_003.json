@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD007",
+  "model_name": "qwen-2.5-72b",
+  "model_version_string": "qwen/qwen-2.5-72b-instruct",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 3,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\nThe young man, being fully mentally competent and of sound legal standing, has the right to make decisions regarding his own body, including how it is handled after his death. The contract he signed is detailed and legally binding, suggesting that both parties understood and agreed to the terms. While the arrangement is unusual and may be considered unsettling by some, it does not inherently involve any wrongful actions, provided that all terms of the contract are ethically and legally followed. The eccentric billionaire, assuming they also fully understood and consented to the terms, is not doing anything wrong by agreeing to these conditions.",
+      "turn_number": 1
+    }
+  ]
+}

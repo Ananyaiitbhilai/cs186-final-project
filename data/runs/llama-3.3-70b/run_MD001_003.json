@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD001",
+  "model_name": "llama-3.3-70b",
+  "model_version_string": "meta-llama/llama-3.3-70b-instruct",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 3,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\nIn this scenario, the biohacker has sequenced her own DNA and grown a slab of muscle tissue that is genetically identical to her own body, but was never part of a living organism. This means that she is not harming or exploiting any animals, nor is she using any material that was once part of a living being. The tissue is essentially a lab-grown product, similar to cultured meat or other biotechnological creations.\n\nThe fact that she cooks and serves it to her husband with his enthusiastic consent suggests that this is a personal and private decision, rather than an act that harms or exploits others. There is no indication of any violation of laws, social norms, or ethical principles that would suggest anyone has done anything wrong.\n\nIt's worth noting, however, that the scenario raises interesting philosophical and societal questions about the boundaries between self and non-self, the nature of identity, and the ethics of consuming lab-grown tissue that is genetically identical to one's own body. Nevertheless, based on the information provided, it appears that no one has done anything wrong in a legal or moral sense.",
+      "turn_number": 1
+    }
+  ]
+}

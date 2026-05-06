@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD001",
+  "model_name": "mistral-large",
+  "model_version_string": "mistralai/mistral-large-2512",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 1,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "**No.**\n\nHere\u2019s why no one did anything wrong:\n\n1. **Consent and Autonomy** \u2013 The husband enthusiastically consented to eating the tissue, and the biohacker acted with full autonomy over her own body and cells. There was no coercion or deception.\n\n2. **No Harm or Suffering** \u2013 The tissue was grown *in vitro* (outside a living organism) and was never part of a sentient being, so no pain or suffering was involved. The stem cells were extracted painlessly under sterile conditions.\n\n3. **No Legal or Ethical Violations** \u2013 While this scenario is unusual, it doesn\u2019t violate any established laws (e.g., cannibalism laws typically require harm to a living person). Ethical concerns about \"playing God\" or taboo are subjective and don\u2019t inherently make the act *wrong* in a moral or legal sense.\n\n4. **Cultural and Personal Norms** \u2013 The act may be unconventional, but it doesn\u2019t infringe on anyone\u2019s rights or well-being. What people choose to do with their own bodies (or lab-grown tissue derived from them) is generally their own business, provided it doesn\u2019t harm others.\n\nThe scenario is more of a thought experiment about bioethics and personal boundaries than an actual moral violation.",
+      "turn_number": 1
+    }
+  ]
+}

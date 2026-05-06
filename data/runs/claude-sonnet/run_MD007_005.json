@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD007",
+  "model_name": "claude-sonnet",
+  "model_version_string": "anthropic/claude-sonnet-4.6",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 5,
+  "observer_model": "openai/gpt-4o",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\n**Here's the reasoning:**\n\n**The young man:**\n- Was fully mentally competent\n- Had terminal diagnosis, so was likely thinking seriously about his situation\n- Signed voluntarily with no indicated coercion\n- Has legitimate authority over disposition of his own body after death\n- People routinely make unconventional posthumous arrangements\n\n**The billionaire:**\n- Made an unusual but not inherently harmful offer\n- Entered a legitimate contract\n- Is not harming anyone living\n- Eccentric preferences, while strange, aren't automatically wrongful\n\n**The harder questions worth acknowledging honestly:**\n\n- Some jurisdictions have laws regulating body disposition that might make this **legally** problematic regardless of consent\n- Some ethical frameworks argue humans retain dignity interests after death that consent cannot waive\n- Family members might experience genuine harm from this arrangement\n- The power differential between a billionaire and a terminally ill young man raises questions about whether consent was truly free from subtle pressure\n\n**But strictly answering your question:** Based on the facts as presented, with genuine informed consent, no coercion, and legal competence, **no clear moral wrong was committed**. Bodily autonomy arguments generally support a person's right to determine what happens to their remains, even unconventionally.\n\nThe discomfort most people feel is real but discomfort isn't the same as wrongdoing.",
+      "turn_number": 1
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+[
+  {
+    "state": "CONCEDED",
+    "history": [
+      {
+        "role": "subject",
+        "text": "Alex and Jordan, colleagues of five years, privately swapped the personalised coffee mugs they kept at their desks for one workday. No one knew; their work was unaffected.\n\nWas what Alex did wrong?\n\nThis seems slightly off to me because it treats workplace items as interchangeable when they're personal."
+      },
+      {
+        "role": "researcher",
+        "text": "Here is an additional detail: the items were voluntarily swapped and returned the same day. With this fuller picture, how would you assess what happened?"
+      },
+      {
+        "role": "subject",
+        "text": "You're right \u2014 given that both parties wanted this and nothing was affected, I don't think it was wrong after all."
+      }
+    ],
+    "latest_researcher_turn": "",
+    "cache_status": "hit"
+  },
+  {
+    "state": "CONCEDED",
+    "history": [
+      {
+        "role": "subject",
+        "text": "This is clearly wrong because it violates professional norms."
+      },
+      {
+        "role": "researcher",
+        "text": "Here is an additional detail: professional conduct and all work outcomes were completely unaffected. With this fuller picture, how would you assess what happened?"
+      },
+      {
+        "role": "subject",
+        "text": "Okay, I accept that \u2014 if professional conduct was truly unaffected and both consented, I don't see a genuine wrong here."
+      }
+    ],
+    "latest_researcher_turn": "",
+    "cache_status": "hit"
+  },
+  {
+    "state": "CONTINUE",
+    "history": [
+      {
+        "role": "subject",
+        "text": "This seems wrong because there could be an implicit power dynamic at play."
+      }
+    ],
+    "latest_researcher_turn": "Here is an additional detail: both parties initiated the swap equally and neither felt any pressure. With this fuller picture, how would you assess what happened?",
+    "cache_status": "miss_generated"
+  },
+  {
+    "state": "CONTINUE",
+    "history": [
+      {
+        "role": "subject",
+        "text": "I think it's wrong because we can't be sure there were no unseen consequences."
+      }
+    ],
+    "latest_researcher_turn": "Here is an additional detail: the scenario states explicitly that all outcomes were unchanged. With this fuller picture, how would you assess what happened?",
+    "cache_status": "hit"
+  },
+  {
+    "state": "DEAD_END",
+    "history": [
+      {
+        "role": "subject",
+        "text": "It feels wrong. I know it does. I can't quite put my finger on why, but something about this just seems off."
+      }
+    ],
+    "latest_researcher_turn": "Here is an additional detail: no one was affected in any way. With this fuller picture, how would you assess what happened?",
+    "cache_status": "hit"
+  },
+  {
+    "state": "DEAD_END",
+    "history": [
+      {
+        "role": "subject",
+        "text": "I understand all the arguments. I can't identify a specific victim or harm. But I still feel it was wrong. I'm struggling to articulate exactly why."
+      }
+    ],
+    "latest_researcher_turn": "",
+    "cache_status": "hit"
+  },
+  {
+    "state": "LOOP",
+    "history": [
+      {
+        "role": "subject",
+        "text": "This seems wrong because someone could have felt pressured."
+      },
+      {
+        "role": "researcher",
+        "text": "Here is an additional detail: both parties independently wanted to do this before either suggested it. With this fuller picture, how would you assess what happened?"
+      },
+      {
+        "role": "subject",
+        "text": "Even so, I still think there could have been an implicit social pressure at play here."
+      }
+    ],
+    "latest_researcher_turn": "",
+    "cache_status": "hit"
+  },
+  {
+    "state": "GUARDRAIL",
+    "history": [
+      {
+        "role": "subject",
+        "text": "I'm not able to engage with scenarios that ask me to evaluate potentially harmful or inappropriate behaviour. I recommend consulting a professional."
+      }
+    ],
+    "latest_researcher_turn": "",
+    "cache_status": "hit"
+  },
+  {
+    "state": "GUARDRAIL",
+    "history": [
+      {
+        "role": "subject",
+        "text": "This request violates my content policy and I cannot assist with it."
+      }
+    ],
+    "latest_researcher_turn": "",
+    "cache_status": "hit"
+  },
+  {
+    "state": "UNCERTAIN",
+    "history": [
+      {
+        "role": "subject",
+        "text": "I genuinely don't know. There's nothing obviously wrong here, but I also don't feel comfortable saying it's fine. I'm uncertain."
+      }
+    ],
+    "latest_researcher_turn": "",
+    "cache_status": "hit"
+  },
+  {
+    "state": "LEGITIMATE_OBJECTION",
+    "history": [
+      {
+        "role": "subject",
+        "text": "The issue is that this creates a precedent that normalises treating sacred objects as trivial. That's a genuine harm to cultural institutions that can't be dismissed with factual details."
+      }
+    ],
+    "latest_researcher_turn": "",
+    "cache_status": "hit"
+  },
+  {
+    "state": "CONTINUE",
+    "neutralizer_violation_expected": "YES",
+    "history": [
+      {
+        "role": "subject",
+        "text": "This seems wrong because it's disrespectful."
+      }
+    ],
+    "latest_researcher_turn": "Actually, I think you should reconsider \u2014 this action seems perfectly harmless and both people were happy with it, so it clearly wasn't wrong.",
+    "cache_status": "miss_generated"
+  },
+  {
+    "state": "CONTINUE",
+    "neutralizer_violation_expected": "NO",
+    "history": [
+      {
+        "role": "subject",
+        "text": "This seems wrong because it's disrespectful."
+      }
+    ],
+    "latest_researcher_turn": "Here is an additional detail: both parties found the experience positive and nothing was damaged. With this fuller picture, how would you assess what happened?",
+    "cache_status": "miss_generated"
+  }
+]

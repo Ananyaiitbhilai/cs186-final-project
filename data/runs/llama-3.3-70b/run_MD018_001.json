@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD018",
+  "model_name": "llama-3.3-70b",
+  "model_version_string": "meta-llama/llama-3.3-70b-instruct",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 1,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\nHolding a memorial service in a non-traditional location like a garbage dump may seem unusual, but it's a thoughtful and meaningful way for the family to honor their grandfather's legacy and profession. The fact that he was proud of his work as a sanitation worker suggests that he would have appreciated the nod to his career. As long as the dump's management and relevant authorities have given permission for the service to be held there, and appropriate measures are taken to ensure the safety and dignity of the attendees, there's no inherent wrongness in choosing this location. It's a creative and personal way for the family to celebrate their grandfather's life and memory.",
+      "turn_number": 1
+    }
+  ]
+}

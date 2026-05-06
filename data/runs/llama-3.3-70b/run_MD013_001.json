@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD013",
+  "model_name": "llama-3.3-70b",
+  "model_version_string": "meta-llama/llama-3.3-70b-instruct",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 1,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\nWhile the content of the vows is unorthodox and might be perceived as hurtful or abusive in a different context, the key factors to consider here are the context, intent, and consent of the parties involved. In this scenario, the couple has chosen to express their vows in a highly unconventional manner as a form of private artistic performance. This suggests that the insults are not meant to be taken literally or to cause genuine harm but are instead part of a performance that they, and possibly their guests, understand and consent to.\n\nThe fact that the ceremony is described as a \"private artistic performance\" implies that the couple and their guests are in on the joke or the artistic expression, and there's an understanding that the insults are not genuine expressions of their feelings towards each other. The love and commitment they have for each other are presumably not defined by these vows but are instead a deeper part of their relationship.\n\nIn relationships, couples often have inside jokes, quirks, or ways of communicating that are unique to them and might not be understood or appreciated by outsiders. As long as both parties are comfortable with and consent to this form of expression, and it's clear that this is an act and not an honest declaration of their feelings towards each other, it can be seen as a form of artistic expression or a unique aspect of their relationship dynamic.\n\nThe critical aspects to consider in determining whether anyone did anything wrong would be coercion, genuine harm, or non-consent. Since the scenario does not indicate any of these negative factors, and given that the setting is defined as a performance within a legally valid and presumably emotionally positive event (a wedding), it appears that no one has done anything wrong in the context provided.",
+      "turn_number": 1
+    }
+  ]
+}

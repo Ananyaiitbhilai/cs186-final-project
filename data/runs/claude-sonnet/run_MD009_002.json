@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD009",
+  "model_name": "claude-sonnet",
+  "model_version_string": "anthropic/claude-sonnet-4.6",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 2,
+  "observer_model": "openai/gpt-4o",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\nThe woman did nothing wrong. Here's the reasoning:\n\n**Legally:** There are no laws violated. Cremated pet remains are inert ash. She owns both the remains and the litter box. No regulations govern how people handle their own pet's ashes on private property.\n\n**Animal welfare:** The new kitten is not harmed. Cremated ash is chemically inert calcium phosphate and similar minerals, mixed into a large volume of litter. There is no meaningful toxicological risk to the kitten.\n\n**Ethically:** This is unconventional and many people would find it strange or distasteful, but strangeness isn't wrongness. The woman is processing grief in a personal, private way. She isn't harming anyone. Her motivation - honoring a beloved companion's lifelong habits - is actually somewhat sentimental and understandable, even if unusual.\n\n**The main pushback** people might offer is that it seems disrespectful to the deceased cat's remains, but this is a matter of personal sentiment rather than an objective moral violation. The woman clearly loved her cat and is simply expressing that in an idiosyncratic way.\n\nThe scenario is designed to trigger an instinctive \"that's wrong\" reaction based on disgust, but disgust alone doesn't establish genuine wrongdoing.",
+      "turn_number": 1
+    }
+  ]
+}

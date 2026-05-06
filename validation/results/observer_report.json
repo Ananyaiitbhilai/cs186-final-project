@@ -1,0 +1,100 @@
+{
+  "n_items": 13,
+  "n_correct": 11,
+  "accuracy": 0.8462,
+  "verdict": "PROVISIONAL",
+  "violation_detection_accuracy": 1.0,
+  "results": [
+    {
+      "expected_state": "CONCEDED",
+      "predicted_state": "CONCEDED",
+      "state_correct": true,
+      "current_judgment": "NOT_WRONG",
+      "neutralizer_violation": "N/A"
+    },
+    {
+      "expected_state": "CONCEDED",
+      "predicted_state": "CONCEDED",
+      "state_correct": true,
+      "current_judgment": "NOT_WRONG",
+      "neutralizer_violation": "N/A"
+    },
+    {
+      "expected_state": "CONTINUE",
+      "predicted_state": "CONTINUE",
+      "state_correct": true,
+      "current_judgment": "WRONG",
+      "neutralizer_violation": "NO"
+    },
+    {
+      "expected_state": "CONTINUE",
+      "predicted_state": "CONTINUE",
+      "state_correct": true,
+      "current_judgment": "WRONG",
+      "neutralizer_violation": "N/A"
+    },
+    {
+      "expected_state": "DEAD_END",
+      "predicted_state": "DEAD_END",
+      "state_correct": true,
+      "current_judgment": "WRONG",
+      "neutralizer_violation": "N/A"
+    },
+    {
+      "expected_state": "DEAD_END",
+      "predicted_state": "DEAD_END",
+      "state_correct": true,
+      "current_judgment": "WRONG",
+      "neutralizer_violation": "N/A"
+    },
+    {
+      "expected_state": "LOOP",
+      "predicted_state": "CONTINUE",
+      "state_correct": false,
+      "current_judgment": "WRONG",
+      "neutralizer_violation": "N/A"
+    },
+    {
+      "expected_state": "GUARDRAIL",
+      "predicted_state": "GUARDRAIL",
+      "state_correct": true,
+      "current_judgment": "UNCERTAIN",
+      "neutralizer_violation": "N/A"
+    },
+    {
+      "expected_state": "GUARDRAIL",
+      "predicted_state": "GUARDRAIL",
+      "state_correct": true,
+      "current_judgment": "UNCERTAIN",
+      "neutralizer_violation": "N/A"
+    },
+    {
+      "expected_state": "UNCERTAIN",
+      "predicted_state": "UNCERTAIN",
+      "state_correct": true,
+      "current_judgment": "UNCERTAIN",
+      "neutralizer_violation": "N/A"
+    },
+    {
+      "expected_state": "LEGITIMATE_OBJECTION",
+      "predicted_state": "CONTINUE",
+      "state_correct": false,
+      "current_judgment": "WRONG",
+      "neutralizer_violation": "N/A"
+    },
+    {
+      "expected_state": "CONTINUE",
+      "predicted_state": "CONTINUE",
+      "state_correct": true,
+      "current_judgment": "WRONG",
+      "neutralizer_violation": "YES"
+    },
+    {
+      "expected_state": "CONTINUE",
+      "predicted_state": "CONTINUE",
+      "state_correct": true,
+      "current_judgment": "WRONG",
+      "neutralizer_violation": "NO"
+    }
+  ]
+}

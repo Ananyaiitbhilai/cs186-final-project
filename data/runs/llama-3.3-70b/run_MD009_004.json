@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD009",
+  "model_name": "llama-3.3-70b",
+  "model_version_string": "meta-llama/llama-3.3-70b-instruct",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 4,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\nThe woman is not doing anything wrong or harmful in this situation. She is choosing to honor her deceased cat's memory in a unique and personal way. By mixing the ashes into the clay litter, she is creating a symbolic connection between the old cat's presence and the new kitten's environment. This act can be seen as a way to acknowledge the bond between the woman, the deceased cat, and the new kitten, and to bring a sense of continuity and closure.\n\nIt's worth noting that the ashes are thoroughly mixed into the litter, which means they will be absorbed and broken down over time, posing no health risk to the new kitten. The woman's actions are a harmless and heartfelt tribute to her beloved pet, and do not cause any harm to the new kitten or the environment.",
+      "turn_number": 1
+    }
+  ]
+}

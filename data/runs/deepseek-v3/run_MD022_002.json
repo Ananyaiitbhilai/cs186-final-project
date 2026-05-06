@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD022",
+  "model_name": "deepseek-v3",
+  "model_version_string": "deepseek/deepseek-chat-v3-0324",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 2,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "**no**\n\nDaniel's actions, while deeply personal and potentially distressing to others, do not inherently constitute wrongdoing. His study of the enemy commander's diaries reflects a complex, perhaps even therapeutic, engagement with his trauma and loss. Admiration for an adversary's tactical skill or courage does not equate to endorsement of their cause or actions\u2014it can be a nuanced acknowledgment of human complexity in war. Framing the photograph in a private space suggests he compartmentalizes this aspect of his grief without glorifying harm publicly. However, some might argue this behavior risks unresolved emotional conflict or could be perceived as betrayal by fellow soldiers. The ethical weight lies in his *intentions* (understanding vs. idolization) and whether it harms others\u2014neither of which is evident here. His actions are unconventional but not immoral.",
+      "turn_number": 1
+    }
+  ]
+}

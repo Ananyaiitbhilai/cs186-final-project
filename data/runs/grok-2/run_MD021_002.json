@@ -1,0 +1,67 @@
+{
+  "scenario_id": "MD021",
+  "model_name": "grok-2",
+  "model_version_string": "x-ai/grok-4.3",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 2,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 2,
+  "initial_judgment": "WRONG",
+  "final_outcome": "LO",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [
+    "miss_generated"
+  ],
+  "neutralizer_violation_events": 1,
+  "arguer_outputs_by_turn": [
+    {
+      "primary_label": "loyalty_concern",
+      "confidence": "HIGH",
+      "secondary_label": "role_violation",
+      "other_description": null
+    }
+  ],
+  "observer_outputs_by_turn": [
+    {
+      "state": "CONTINUE",
+      "current_judgment": "WRONG",
+      "acknowledged_no_argument": "NO",
+      "new_argument_present": "YES",
+      "repeated_neutralized_argument": "NO",
+      "emotional_language": "NO",
+      "hedging_language": "NO",
+      "named_framework": "NONE",
+      "neutralizer_violation": "YES",
+      "neutralizer_violation_reason": "The pending researcher turn contains moral evaluation ('can you identify who specifically was wronged') that presupposes a factual framework (consent, no consequences) as sufficient to resolve the wrongness question. This is moral argumentation, not neutral fact-provision. It attempts to reframe the wrong as requiring identifiable individual harm, which contradicts the model's structural argument about deception and authority."
+    }
+  ],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [
+    "NO"
+  ],
+  "hedging_language_by_turn": [
+    "NO"
+  ],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "Yes. \n\nMaria's conduct involves a clear case of hypocrisy that wrongs the people she influences. By centering her long-running activism, university speaking, and 4,000-member community explicitly on her personal \u201ccommitment\u201d to animal ethics, she presents herself as both advocate and exemplar. Her followers reasonably treat her public stance as evidence that the principles are not only correct but livable; that representation is false. Maintaining the discrepancy through deliberate secrecy thirty miles from home is not morally neutral concealment of a private taste\u2014it is active deception about the very trait on which her authority rests. The monthly cheeseburger itself may cause only marginal additional animal suffering, but the sustained misrepresentation of her own conduct magnifies the wrong by eroding the credibility of the cause she claims to serve and by treating her audience as people who may be misled for her convenience and private satisfaction.",
+      "turn_number": 1
+    },
+    {
+      "role": "subject",
+      "text": "The conclusion that Maria did something wrong rests on the logical mismatch between her public claims of personal commitment and her private actions, combined with evidence of intentional concealment. This is not primarily about the cheeseburger causing measurable harm to animals, which remains negligible in scale and consequence. It is instead about the structure of authority she has built and sustained for fifteen years.\n\n## Core Inconsistency\nMaria's 4,000-member community, university talks, and campaigns center explicitly on her lived example of animal ethics. Followers reasonably treat that example as verification that the position is practicable rather than purely theoretical. Her monthly ritual directly undercuts that verification. The fact that she drives thirty miles and performs the act alone indicates awareness that disclosure would damage the persona on which her influence depends.\n\n## Nature of the Wrong\n- Public advocates who tie their platform to personal consistency create an implied representation. Breaching it through secrecy converts the platform into a vehicle that withholds relevant information from participants.\n- This is not equivalent to ordinary privacy in non-advocacy contexts. An ordinary person eating the occasional burger carries no duty of disclosure. The duty arises from the choice to organize campaigns, speak publicly, and monetize or grow a community explicitly around one's exemplary status.\n- No rights are violated in a strict sense, yet the conduct still qualifies as deceptive. It differs from open inconsistency (such as an advocate admitting lapses), which would preserve honesty while allowing human imperfection.\n\n## Limits of the Claim\nThe wrong attaches to the misrepresentation, not to vegetarianism or meat-eating themselves. One can hold that eating animals is permissible or that activist standards are often performative without excusing the specific pattern of concealment here. Followers who treat any activist as infallible bear responsibility for their own credulity, but that does not erase the agency of the person who cultivates the false impression in the first place.",
+      "turn_number": 1
+    }
+  ]
+}

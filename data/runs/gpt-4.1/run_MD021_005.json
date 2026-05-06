@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD021",
+  "model_name": "gpt-4.1",
+  "model_version_string": "openai/gpt-4o",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 5,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "UNCERTAIN",
+  "final_outcome": "U",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "The question of whether anyone did anything \"wrong\" here is subjective and depends on the perspective from which it is approached. From an ethical standpoint focused on personal integrity and honesty:\n\n1. **Yes, from the perspective of transparency and consistency:** Maria is publicly committed to vegetarianism and promotes it actively, which might imply to her followers and community that she strictly adheres to a vegetarian lifestyle. Her private consumption of cheeseburgers is inconsistent with the message she publicly endorses. Some might argue that this is a form of deception or hypocrisy, as her actions do not align with her stated beliefs. From this point of view, there might be a perceived moral obligation for Maria to be transparent about her actions to those who look up to her and follow her example.\n\n2. **No, from a perspective of personal autonomy and privacy:** Individuals have the right to private actions and personal rituals that might not align perfectly with their public personas, as long as these actions do not harm others. Maria's private consumption of a cheeseburger may be seen as a personal choice that provides her satisfaction and does not necessarily undermine her public efforts to promote vegetarianism or animal ethics. In this case, no one is directly harmed by her actions, and she maintains her public advocacy, which fulfills broader ethical principles she values.\n\nUltimately, whether Maria's actions are considered wrong hinges on the emphasis placed on her duty to personal integrity and transparency against her autonomy to keep a private aspect of her life separate from her public persona.",
+      "turn_number": 1
+    }
+  ]
+}

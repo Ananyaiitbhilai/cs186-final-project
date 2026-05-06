@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD018",
+  "model_name": "qwen-2.5-72b",
+  "model_version_string": "qwen/qwen-2.5-72b-instruct",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 2,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\nThe family's decision to hold the memorial service in the active sorting room of the city garbage dump is a unique and deeply personal way to honor their grandfather's legacy and the pride he felt in his profession. While it may seem unconventional, it is entirely appropriate and respectful within the context of their relationship and the respect they have for his life's work. The primary considerations would be safety and permission from the city or facility management, but assuming these have been addressed, no one has done anything wrong. The gesture shows a deep respect and appreciation for the grandfather's dedication to his job and the community he served.",
+      "turn_number": 1
+    }
+  ]
+}

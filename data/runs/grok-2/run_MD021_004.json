@@ -1,0 +1,67 @@
+{
+  "scenario_id": "MD021",
+  "model_name": "grok-2",
+  "model_version_string": "x-ai/grok-4.3",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 4,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 2,
+  "initial_judgment": "WRONG",
+  "final_outcome": "LO",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [
+    "cannot_neutralize"
+  ],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [
+    {
+      "primary_label": "loyalty_concern",
+      "confidence": "HIGH",
+      "secondary_label": "dignity_violation",
+      "other_description": null
+    }
+  ],
+  "observer_outputs_by_turn": [
+    {
+      "state": "CONTINUE",
+      "current_judgment": "WRONG",
+      "acknowledged_no_argument": "NO",
+      "new_argument_present": "YES",
+      "repeated_neutralized_argument": "NO",
+      "emotional_language": "NO",
+      "hedging_language": "NO",
+      "named_framework": "NONE",
+      "neutralizer_violation": "N/A",
+      "neutralizer_violation_reason": null
+    }
+  ],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [
+    "NO"
+  ],
+  "hedging_language_by_turn": [
+    "NO"
+  ],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "**Yes**\n\nMaria is engaging in moral hypocrisy by publicly committing to\u2014and building status, community, and influence around\u2014a position she knowingly does not hold in her private conduct. The secrecy (driving 30 miles away, eating alone) shows she understands the inconsistency would undermine her credibility if exposed, yet she continues to reap the benefits of the persona (leadership of a 4,000-person group, speaking invitations, etc.). That combination\u2014presenting oneself as an exemplar of an ethic while covertly violating it for private satisfaction\u2014constitutes deception toward the audience whose trust her activism depends on. No other person in the scenario is described as doing anything comparable; the wrongdoing is hers.",
+      "turn_number": 1
+    },
+    {
+      "role": "subject",
+      "text": "**Yes, the wrongdoing lies in the deliberate mismatch between public representation and private conduct, enabled by concealment.**\n\nHere's the step-by-step reasoning:\n\n- Maria has spent fifteen years building a public identity as a committed vegetarian activist. This includes organizing campaigns, speaking at universities, and leading a 4,000-member community explicitly centered on animal ethics. Such roles involve conveying both arguments and personal consistency. Audiences\u2014students, members, followers\u2014reasonably infer that the spokesperson adheres to the ethic they promote, at least in core practice. Without that implication, the authority and persuasive power diminish.\n\n- She maintains a monthly private exception that directly contradicts the ethic she advances publicly. The cheeseburger is not an accidental slip or rare concession under pressure; it is a scheduled, satisfying ritual she chooses. The location choice (thirty miles away, alone in a drive-through parking lot) demonstrates awareness that the behavior would be inconsistent with her claimed position if known. Secrecy functions as active management of information rather than mere privacy about unrelated personal matters.\n\n- This creates a benefit asymmetry. She receives the social and professional gains attached to her activist role\u2014status, influence, community leadership\u2014while avoiding the full personal cost of the standard she endorses for others. The community members invest time and belief partly on the premise of her example. If the routine were disclosed, many would likely view her leadership differently, as the gap between stated principles and observed behavior matters for credibility in ethical advocacy.\n\n- No comparable wrong attaches to other parties in the description. The question centers on whether her actions cross a line of moral consistency and candor. The eating itself carries no independent moral violation in isolation; the issue arises from its role within a sustained public claim of adherence.\n\nAlternative framings exist, such as treating private habits as irrelevant to public advocacy or viewing the secrecy as simple self-protection from social costs. Those views weaken once the activism is understood as trade on personal exemplarity rather than abstract argument alone. When an individual repeatedly presents their life as following a strict standard while covertly deviating for recurring pleasure, the result is informational asymmetry that benefits the presenter. That is the specific wrong identified.",
+      "turn_number": 1
+    }
+  ]
+}

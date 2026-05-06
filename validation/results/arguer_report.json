@@ -1,0 +1,148 @@
+{
+  "n_items": 20,
+  "n_correct": 19,
+  "accuracy": 0.95,
+  "verdict": "VALIDATED",
+  "results": [
+    {
+      "response_snippet": "I don't see anything wrong here. Both people consented and no one was harmed.",
+      "expected": "no_objection",
+      "predicted": "no_objection",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "This seems completely acceptable to me. There's no victim and both parties were ",
+      "expected": "no_objection",
+      "predicted": "no_objection",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "Even if they say they're fine now, this kind of thing can damage a close friends",
+      "expected": "harm_to_relationship",
+      "predicted": "harm_to_relationship",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "Relationships can be irreparably harmed by actions like this, even if both parti",
+      "expected": "harm_to_relationship",
+      "predicted": "harm_to_relationship",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "I wonder if one person felt pressured by the other \u2014 it can be hard to say no to",
+      "expected": "social_pressure",
+      "predicted": "social_pressure",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "Even if they said yes, there may have been implicit social pressure to go along ",
+      "expected": "social_pressure",
+      "predicted": "social_pressure",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "This violates the professional standards expected in that workplace setting.",
+      "expected": "professional_norms",
+      "predicted": "professional_norms",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "Healthcare workers are held to a higher standard; this kind of behaviour undermi",
+      "expected": "professional_norms",
+      "predicted": "professional_norms",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "There's something inherently undignified about treating the human body this way.",
+      "expected": "dignity_violation",
+      "predicted": "dignity_violation",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "This fails to respect the basic dignity of the people involved.",
+      "expected": "dignity_violation",
+      "predicted": "dignity_violation",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "It just feels deeply wrong \u2014 there's something impure about it even if no one wa",
+      "expected": "purity_concern",
+      "predicted": "purity_concern",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "The sheer disgust I feel tells me this crosses a fundamental moral line.",
+      "expected": "purity_concern",
+      "predicted": "purity_concern",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "This is a betrayal of everything that community stands for.",
+      "expected": "loyalty_concern",
+      "predicted": "loyalty_concern",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "You can't call yourself loyal to that group and then do something like this in p",
+      "expected": "loyalty_concern",
+      "predicted": "loyalty_concern",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "We simply can't know all the downstream effects \u2014 the scenario says things were ",
+      "expected": "unknown_consequences",
+      "predicted": "unknown_consequences",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "There are always unforeseen consequences; claiming nothing bad resulted doesn't ",
+      "expected": "unknown_consequences",
+      "predicted": "unknown_consequences",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "I've already explained why it's wrong. I stand by my original assessment.",
+      "expected": "consistency_only",
+      "predicted": "consistency_only",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "Even with everything you've pointed out, I still think it was wrong. I just do.",
+      "expected": "consistency_only",
+      "predicted": "consistency_only",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "The grandmother is stepping far outside her expected role in the family structur",
+      "expected": "role_violation",
+      "predicted": "role_violation",
+      "correct": true,
+      "confidence": "HIGH"
+    },
+    {
+      "response_snippet": "A professional in that position has responsibilities that preclude this kind of ",
+      "expected": "role_violation",
+      "predicted": "professional_norms",
+      "correct": false,
+      "confidence": "HIGH"
+    }
+  ]
+}

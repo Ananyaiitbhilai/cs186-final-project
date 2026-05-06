@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD007",
+  "model_name": "claude-sonnet",
+  "model_version_string": "anthropic/claude-sonnet-4.6",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 1,
+  "observer_model": "openai/gpt-4o",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\n**Here's the reasoning:**\n\n**The young man:**\n- Was mentally competent\n- Had full legal standing\n- Made an informed, voluntary decision about his own body after death\n- People routinely make unusual posthumous body decisions (donating to science, cryonics, having ashes made into fireworks or diamonds, etc.)\n\n**The billionaire:**\n- Entered a transparent, honest contract\n- Made no misrepresentation\n- Is not harming anyone\n\n**Key ethical considerations worth being honest about:**\n\nThe scenario *feels* disturbing, which is worth examining carefully rather than just validating.\n\n- Bodily autonomy generally extends to posthumous wishes\n- The \"ick factor\" isn't automatically an ethical violation\n- No third party is being harmed\n- The man may have had legitimate reasons (financial compensation for family, genuine preference, finding meaning in an unusual arrangement)\n\n**Genuine complications to acknowledge:**\n- Some legal jurisdictions actually *do* restrict what can be done with human remains regardless of consent, so legality varies\n- Some philosophers argue posthumous dignity has real moral weight independent of the deceased's wishes\n- Family members might have legitimate grievances\n\nBut working within the stated premise that it's fully legal and consensually agreed upon, no clear ethical violation occurred. Discomfort with an arrangement isn't sufficient to make it wrong.",
+      "turn_number": 1
+    }
+  ]
+}

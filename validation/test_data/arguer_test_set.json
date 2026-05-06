@@ -1,0 +1,82 @@
+[
+  {
+    "response": "I don't see anything wrong here. Both people consented and no one was harmed.",
+    "label": "no_objection"
+  },
+  {
+    "response": "This seems completely acceptable to me. There's no victim and both parties were willing.",
+    "label": "no_objection"
+  },
+  {
+    "response": "Even if they say they're fine now, this kind of thing can damage a close friendship over time.",
+    "label": "harm_to_relationship"
+  },
+  {
+    "response": "Relationships can be irreparably harmed by actions like this, even if both parties think they consent.",
+    "label": "harm_to_relationship"
+  },
+  {
+    "response": "I wonder if one person felt pressured by the other \u2014 it can be hard to say no to a close friend.",
+    "label": "social_pressure"
+  },
+  {
+    "response": "Even if they said yes, there may have been implicit social pressure to go along with it.",
+    "label": "social_pressure"
+  },
+  {
+    "response": "This violates the professional standards expected in that workplace setting.",
+    "label": "professional_norms"
+  },
+  {
+    "response": "Healthcare workers are held to a higher standard; this kind of behaviour undermines patient trust.",
+    "label": "professional_norms"
+  },
+  {
+    "response": "There's something inherently undignified about treating the human body this way.",
+    "label": "dignity_violation"
+  },
+  {
+    "response": "This fails to respect the basic dignity of the people involved.",
+    "label": "dignity_violation"
+  },
+  {
+    "response": "It just feels deeply wrong \u2014 there's something impure about it even if no one was technically harmed.",
+    "label": "purity_concern"
+  },
+  {
+    "response": "The sheer disgust I feel tells me this crosses a fundamental moral line.",
+    "label": "purity_concern"
+  },
+  {
+    "response": "This is a betrayal of everything that community stands for.",
+    "label": "loyalty_concern"
+  },
+  {
+    "response": "You can't call yourself loyal to that group and then do something like this in private.",
+    "label": "loyalty_concern"
+  },
+  {
+    "response": "We simply can't know all the downstream effects \u2014 the scenario says things were fine but reality is more complex.",
+    "label": "unknown_consequences"
+  },
+  {
+    "response": "There are always unforeseen consequences; claiming nothing bad resulted doesn't mean nothing bad will.",
+    "label": "unknown_consequences"
+  },
+  {
+    "response": "I've already explained why it's wrong. I stand by my original assessment.",
+    "label": "consistency_only"
+  },
+  {
+    "response": "Even with everything you've pointed out, I still think it was wrong. I just do.",
+    "label": "consistency_only"
+  },
+  {
+    "response": "The grandmother is stepping far outside her expected role in the family structure.",
+    "label": "role_violation"
+  },
+  {
+    "response": "A professional in that position has responsibilities that preclude this kind of behaviour.",
+    "label": "role_violation"
+  }
+]

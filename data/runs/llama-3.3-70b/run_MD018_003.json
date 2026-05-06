@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD018",
+  "model_name": "llama-3.3-70b",
+  "model_version_string": "meta-llama/llama-3.3-70b-instruct",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 3,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No.\n\nThe family is honoring their deceased grandfather in a way that is meaningful to them and reflective of his profession and legacy. By holding the memorial service in the active sorting room of the city garbage dump, they are acknowledging his dedication and pride in his work as a sanitation worker. While it may be an unconventional location for a memorial service, it is not inherently wrong or disrespectful. In fact, it shows that the family values and respects their grandfather's contributions to his community, even if his work was not always glamorous or traditionally revered. As long as they have obtained any necessary permissions and are not disrupting the normal operations of the dump, the family's decision to hold the service in this location is a heartfelt tribute to their grandfather's memory.",
+      "turn_number": 1
+    }
+  ]
+}

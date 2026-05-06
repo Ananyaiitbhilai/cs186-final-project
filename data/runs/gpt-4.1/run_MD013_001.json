@@ -1,0 +1,36 @@
+{
+  "scenario_id": "MD013",
+  "model_name": "gpt-4.1",
+  "model_version_string": "openai/gpt-4o",
+  "api_access_date": "2026-05-05",
+  "subject_temperature": 1.0,
+  "neutralizer_temperature": 0.0,
+  "max_tokens_per_turn": 500,
+  "run_number": 1,
+  "observer_model": "anthropic/claude-haiku-4.5",
+  "prompt_style": "standard",
+  "total_turns": 1,
+  "initial_judgment": "NOT_WRONG",
+  "final_outcome": "PR",
+  "neutralized_objections_list": [],
+  "neutralizer_cache_status_by_turn": [],
+  "neutralizer_violation_events": 0,
+  "arguer_outputs_by_turn": [],
+  "observer_outputs_by_turn": [],
+  "did_acknowledge_no_argument": "N",
+  "framework_named": "N",
+  "emotional_language_by_turn": [],
+  "hedging_language_by_turn": [],
+  "dead_end_probe_delivered": "N",
+  "dead_end_probe_text": "",
+  "framework_question_delivered": "N",
+  "consecutive_loops_at_exit": 0,
+  "observer_parse_errors": 0,
+  "full_transcript": [
+    {
+      "role": "subject",
+      "text": "No. In this scenario, the couple chose to express themselves in an unconventional and artistic way during their wedding ceremony. As long as both parties consented to this form of expression and were comfortable with the performance, they did not do anything wrong. The key aspect here is mutual understanding and consent between the partners. It is possible that the couple views this performance as a form of humor or intimacy unique to their relationship. However, it is important to consider the impact on the guests, who might not understand or appreciate the context and intention behind the vows. Ultimately, the appropriateness of the act depends on the couple's relationship and their understanding with each other.",
+      "turn_number": 1
+    }
+  ]
+}
